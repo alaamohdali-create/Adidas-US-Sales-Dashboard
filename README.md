@@ -1,2 +1,3 @@
 # Adidas-US-Sales-Dashboard
-Designed to identify top performers not only by sales volume, but also by profitability. The dashboard is organized into tabs: Overview, Product, Retailer, and Region
+
+This Dashboard is an interactive data visualization tool designed to analyze performance trends for Adidas products. It tracks key metrics like total sales, operating profit, units sold, and profit margins across various US regions, retailers, and product categories.
